@@ -1,0 +1,6 @@
+{
+  "name": "TKK - Estande de Testes de Armas 3D",
+  "description": "Arenas multiplayer 3D em 1ª e 3ª pessoa com armeiro tático, personalização de operador, sensor de dano direcional e menu completo de câmera e sensibilidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
